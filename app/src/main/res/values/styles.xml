@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="dot_active">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">8dp</item>
+        <item name="android:background">@drawable/dot_active_bg</item>
+        <item name="android:layout_margin">3dp</item>
+    </style>
+
+    <style name="dot_inactive">
+        <item name="android:layout_width">8dp</item>
+        <item name="android:layout_height">8dp</item>
+        <item name="android:background">@drawable/dot_inactive_bg</item>
+        <item name="android:layout_margin">3dp</item>
+    </style>
+
+</resources>

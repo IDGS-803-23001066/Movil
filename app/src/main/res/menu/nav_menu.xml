@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_monitor"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Panel de Monitoreo" />
+    <item
+        android:id="@+id/nav_clinical"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Registro Clínico" />
+    <item
+        android:id="@+id/nav_filter_info"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Filtro Biométrico" />
+
+    <item android:title="">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+
+</menu>

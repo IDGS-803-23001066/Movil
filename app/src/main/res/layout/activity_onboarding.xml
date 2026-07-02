@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5EFE6"
+    android:padding="20dp">
+
+    <!-- CONTENIDO CENTRADO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- PASO -->
+        <TextView
+            android:id="@+id/txtPaso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. POSICIONAMIENTO CORRECTO"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#6B6B6B"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- IMAGEN -->
+        <ImageView
+            android:id="@+id/imgOnboarding"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:src="@drawable/mano"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_image_rounded"/>
+
+        <!-- TITULO -->
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Posicionamiento Correcto"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2C2C2C"
+            android:layout_marginTop="20dp"/>
+
+        <!-- DESCRIPCIÓN -->
+        <TextView
+            android:id="@+id/txtDescripcion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Asegúrate de que tu VitalBand esté 1 cm por encima de la articulación de la muñeca para lecturas precisas."
+            android:textSize="14sp"
+            android:textColor="#6B6B6B"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:paddingHorizontal="20dp"/>
+
+    </LinearLayout>
+
+    <!-- INDICADORES -->
+    <LinearLayout
+        android:id="@+id/layoutDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <View
+            android:id="@+id/dot1"
+            style="@style/dot_active"/>
+
+        <View
+            android:id="@+id/dot2"
+            style="@style/dot_inactive"/>
+
+        <View
+            android:id="@+id/dot3"
+            style="@style/dot_inactive"/>
+    </LinearLayout>
+
+    <!-- BOTONES -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- OMITIR -->
+        <Button
+            android:id="@+id/btnOmitir"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:text="Omitir"
+            android:backgroundTint="#E0E0E0"
+            android:textColor="#2C2C2C"/>
+
+        <Space
+            android:layout_width="10dp"
+            android:layout_height="wrap_content"/>
+
+        <!-- SIGUIENTE -->
+        <Button
+            android:id="@+id/btnSiguiente"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="50dp"
+            android:text="Siguiente"
+            android:backgroundTint="#E8A020"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+</LinearLayout>
